@@ -1,21 +1,21 @@
-# Rail Fence Cipher – Information Security Project
+# CipherLab – Information Security Project
 
-A web project that studies the **Rail Fence cipher** (transposition cipher, with an offset variant).
+A single-page website that teaches four classic ciphers:
 
-**Live URL:** https://fareedullah-achakzai.github.io/railfence-cipher/
+- **Rail Fence** (transposition, with offset variant)
+- **Hill** (3×3 matrix, mod 26)
+- **Columnar Transposition** (keyword)
+- **XOR** (bitwise stream cipher)
 
-## What is covered
-- How the algorithm works (encryption, decryption, key space)
-- Limitations and drawbacks
-- Attacks: brute force, frequency analysis, known-plaintext, ciphertext-only
-- Countermeasures
-- Real-life applications
-- Interactive encrypt/decrypt tool
+## What each cipher page has
+Five options: Overview, How it works, Try it (live encrypt/decrypt), Attack (working attack demos) and Defence (countermeasures, real-life use, limits).
+A **Self-Test** page runs automatic checks on all ciphers and attacks.
 
 ## Run locally
 Open `index.html` in any browser. No installation is needed.
 
 ## Author
-Fareedullah Achakzai
+Developed by Fareedullah Achakzai
 
 Roll No: 25021598-267
+
